@@ -147,4 +147,31 @@
     <string name="tutorial_step_toggle_desc">点击此处查看折扣、3x2等优惠选项。</string>
     <string name="tutorial_step_templates_title">已保存的模板</string>
     <string name="tutorial_step_templates_desc">勾选此框可将此产品的配置保存为可重复使用的模板。下次选择模板后，字段将自动填充。</string>
+
+    <!-- Updates -->
+    <string name="settings_updates">更新</string>
+    <string name="settings_update_channel">更新渠道</string>
+    <string name="settings_update_channel_desc">测试版会更早获得新功能，但可能存在问题</string>
+    <string name="settings_update_channel_stable">稳定版</string>
+    <string name="settings_update_channel_beta">测试版</string>
+    <string name="settings_update_auto">打开应用时检查</string>
+    <string name="settings_update_auto_desc">在 GitHub 上检查是否有新版本</string>
+    <string name="settings_update_check_now">检查更新</string>
+    <string name="settings_update_checking">正在检查…</string>
+    <string name="settings_update_up_to_date">已是最新版本</string>
+    <string name="settings_update_available">有新版本 %s。点击安装</string>
+    <string name="settings_update_error">无法检查，请检查网络连接</string>
+    <string name="settings_update_dev_build">开发版不会自动更新</string>
+    <string name="update_dialog_title">有新版本可用</string>
+    <string name="update_dialog_message">PorKilo %1$s 已发布（当前版本 %2$s）。</string>
+    <string name="update_dialog_beta_note">这是测试版，可能存在问题。</string>
+    <string name="update_dialog_changes">更新内容</string>
+    <string name="update_dialog_install">更新</string>
+    <string name="update_dialog_later">稍后</string>
+    <string name="update_dialog_skip">跳过</string>
+    <string name="update_downloading">正在下载… %d%%</string>
+    <string name="update_permission_needed">请允许 PorKilo 安装未知应用，然后再次点击“更新”。</string>
+    <string name="update_open_settings">打开设置</string>
+    <string name="update_download_failed">无法下载更新。</string>
+    <string name="update_install_failed">无法安装：%s</string>
 </resources>

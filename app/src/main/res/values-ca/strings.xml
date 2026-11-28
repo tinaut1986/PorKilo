@@ -146,4 +146,31 @@
     <string name="tutorial_step_toggle_desc">Prem aquí per veure opcions d\'oferta com descomptes, 3x2 i més.</string>
     <string name="tutorial_step_templates_title">Formats desats</string>
     <string name="tutorial_step_templates_desc">Marca aquesta casella per desar la configuració d\'aquest producte com a format reutilitzable. La propera vegada, selecciona el format i els camps s\'ompliran sols.</string>
+
+    <!-- Updates -->
+    <string name="settings_updates">Actualitzacions</string>
+    <string name="settings_update_channel">Canal d’actualitzacions</string>
+    <string name="settings_update_channel_desc">La beta rep les novetats abans, però pot tenir errors</string>
+    <string name="settings_update_channel_stable">Estable</string>
+    <string name="settings_update_channel_beta">Beta</string>
+    <string name="settings_update_auto">Cercar en obrir l’app</string>
+    <string name="settings_update_auto_desc">Comprova a GitHub si hi ha una versió nova</string>
+    <string name="settings_update_check_now">Cercar actualitzacions</string>
+    <string name="settings_update_checking">Comprovant…</string>
+    <string name="settings_update_up_to_date">Tens l’última versió</string>
+    <string name="settings_update_available">Versió %s disponible. Prem per instal·lar-la</string>
+    <string name="settings_update_error">No s’ha pogut comprovar. Revisa la connexió</string>
+    <string name="settings_update_dev_build">Les versions de desenvolupament no s’actualitzen soles</string>
+    <string name="update_dialog_title">Nova versió disponible</string>
+    <string name="update_dialog_message">PorKilo %1$s està disponible (tens la %2$s).</string>
+    <string name="update_dialog_beta_note">És una versió beta: pot tenir errors.</string>
+    <string name="update_dialog_changes">Novetats</string>
+    <string name="update_dialog_install">Actualitzar</string>
+    <string name="update_dialog_later">Més tard</string>
+    <string name="update_dialog_skip">Ometre</string>
+    <string name="update_downloading">Descarregant… %d%%</string>
+    <string name="update_permission_needed">Permet a PorKilo instal·lar apps desconegudes i torna a prémer Actualitzar.</string>
+    <string name="update_open_settings">Obrir ajustos</string>
+    <string name="update_download_failed">No s’ha pogut descarregar l’actualització.</string>
+    <string name="update_install_failed">No s’ha pogut instal·lar: %s</string>
 </resources>

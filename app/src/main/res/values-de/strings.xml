@@ -146,4 +146,31 @@
     <string name="tutorial_step_toggle_desc">Tippen Sie hier, um Angebotsoptionen wie Rabatte, 3-für-2 und mehr zu sehen.</string>
     <string name="tutorial_step_templates_title">Gespeicherte Vorlagen</string>
     <string name="tutorial_step_templates_desc">Aktivieren Sie dieses Kontrollkästchen, um die Konfiguration dieses Produkts als wiederverwendbare Vorlage zu speichern. Beim nächsten Mal wählen Sie die Vorlage aus und die Felder werden automatisch ausgefüllt.</string>
+
+    <!-- Updates -->
+    <string name="settings_updates">Updates</string>
+    <string name="settings_update_channel">Update-Kanal</string>
+    <string name="settings_update_channel_desc">Die Beta erhält Neuerungen früher, kann aber Fehler haben</string>
+    <string name="settings_update_channel_stable">Stabil</string>
+    <string name="settings_update_channel_beta">Beta</string>
+    <string name="settings_update_auto">Beim Öffnen prüfen</string>
+    <string name="settings_update_auto_desc">Sucht auf GitHub nach einer neuen Version</string>
+    <string name="settings_update_check_now">Nach Updates suchen</string>
+    <string name="settings_update_checking">Wird geprüft…</string>
+    <string name="settings_update_up_to_date">Du hast die neueste Version</string>
+    <string name="settings_update_available">Version %s verfügbar. Zum Installieren tippen</string>
+    <string name="settings_update_error">Prüfung fehlgeschlagen. Verbindung prüfen</string>
+    <string name="settings_update_dev_build">Entwicklungsversionen aktualisieren sich nicht selbst</string>
+    <string name="update_dialog_title">Neue Version verfügbar</string>
+    <string name="update_dialog_message">PorKilo %1$s ist verfügbar (du hast %2$s).</string>
+    <string name="update_dialog_beta_note">Dies ist eine Beta-Version: Sie kann Fehler haben.</string>
+    <string name="update_dialog_changes">Neuerungen</string>
+    <string name="update_dialog_install">Aktualisieren</string>
+    <string name="update_dialog_later">Später</string>
+    <string name="update_dialog_skip">Überspringen</string>
+    <string name="update_downloading">Wird heruntergeladen… %d%%</string>
+    <string name="update_permission_needed">Erlaube PorKilo, unbekannte Apps zu installieren, und tippe erneut auf Aktualisieren.</string>
+    <string name="update_open_settings">Einstellungen öffnen</string>
+    <string name="update_download_failed">Das Update konnte nicht heruntergeladen werden.</string>
+    <string name="update_install_failed">Installation fehlgeschlagen: %s</string>
 </resources>

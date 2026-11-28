@@ -146,4 +146,31 @@
     <string name="tutorial_step_toggle_desc">Tik hier om aanbiedingsopties te zien zoals kortingen, 3x2 en meer.</string>
     <string name="tutorial_step_templates_title">Opgeslagen sjablonen</string>
     <string name="tutorial_step_templates_desc">Vink dit vakje aan om de configuratie van dit product op te slaan als herbruikbaar sjabloon. De volgende keer selecteert u het sjabloon en worden de velden automatisch ingevuld.</string>
+
+    <!-- Updates -->
+    <string name="settings_updates">Updates</string>
+    <string name="settings_update_channel">Updatekanaal</string>
+    <string name="settings_update_channel_desc">De bèta krijgt nieuwe functies eerder, maar kan fouten bevatten</string>
+    <string name="settings_update_channel_stable">Stabiel</string>
+    <string name="settings_update_channel_beta">Bèta</string>
+    <string name="settings_update_auto">Controleren bij openen</string>
+    <string name="settings_update_auto_desc">Zoekt op GitHub naar een nieuwe versie</string>
+    <string name="settings_update_check_now">Zoeken naar updates</string>
+    <string name="settings_update_checking">Controleren…</string>
+    <string name="settings_update_up_to_date">Je hebt de nieuwste versie</string>
+    <string name="settings_update_available">Versie %s beschikbaar. Tik om te installeren</string>
+    <string name="settings_update_error">Controle mislukt. Controleer je verbinding</string>
+    <string name="settings_update_dev_build">Ontwikkelversies werken zichzelf niet bij</string>
+    <string name="update_dialog_title">Nieuwe versie beschikbaar</string>
+    <string name="update_dialog_message">PorKilo %1$s is beschikbaar (je hebt %2$s).</string>
+    <string name="update_dialog_beta_note">Dit is een bètaversie: er kunnen fouten in zitten.</string>
+    <string name="update_dialog_changes">Wat is er nieuw</string>
+    <string name="update_dialog_install">Bijwerken</string>
+    <string name="update_dialog_later">Later</string>
+    <string name="update_dialog_skip">Overslaan</string>
+    <string name="update_downloading">Downloaden… %d%%</string>
+    <string name="update_permission_needed">Sta PorKilo toe onbekende apps te installeren en tik opnieuw op Bijwerken.</string>
+    <string name="update_open_settings">Instellingen openen</string>
+    <string name="update_download_failed">De update kon niet worden gedownload.</string>
+    <string name="update_install_failed">Installeren mislukt: %s</string>
 </resources>

@@ -147,4 +147,31 @@
     <string name="tutorial_step_toggle_desc">ここをタップして割引・3x2などのオファーオプションを確認できます。</string>
     <string name="tutorial_step_templates_title">保存済みテンプレート</string>
     <string name="tutorial_step_templates_desc">このチェックボックスをオンにすると、この製品の設定を再利用可能なテンプレートとして保存できます。次回はテンプレートを選択するだけで自動入力されます。</string>
+
+    <!-- Updates -->
+    <string name="settings_updates">アップデート</string>
+    <string name="settings_update_channel">アップデートチャンネル</string>
+    <string name="settings_update_channel_desc">ベータ版は新機能を早く受け取れますが、不具合がある場合があります</string>
+    <string name="settings_update_channel_stable">安定版</string>
+    <string name="settings_update_channel_beta">ベータ版</string>
+    <string name="settings_update_auto">アプリ起動時に確認</string>
+    <string name="settings_update_auto_desc">GitHub で新しいバージョンを確認します</string>
+    <string name="settings_update_check_now">アップデートを確認</string>
+    <string name="settings_update_checking">確認中…</string>
+    <string name="settings_update_up_to_date">最新バージョンです</string>
+    <string name="settings_update_available">バージョン %s が利用可能です。タップしてインストール</string>
+    <string name="settings_update_error">確認できませんでした。接続を確認してください</string>
+    <string name="settings_update_dev_build">開発版は自動でアップデートされません</string>
+    <string name="update_dialog_title">新しいバージョンがあります</string>
+    <string name="update_dialog_message">PorKilo %1$s が利用可能です（現在 %2$s）。</string>
+    <string name="update_dialog_beta_note">これはベータ版です。不具合がある場合があります。</string>
+    <string name="update_dialog_changes">変更点</string>
+    <string name="update_dialog_install">アップデート</string>
+    <string name="update_dialog_later">後で</string>
+    <string name="update_dialog_skip">スキップ</string>
+    <string name="update_downloading">ダウンロード中… %d%%</string>
+    <string name="update_permission_needed">PorKilo に不明なアプリのインストールを許可してから、もう一度「アップデート」をタップしてください。</string>
+    <string name="update_open_settings">設定を開く</string>
+    <string name="update_download_failed">アップデートをダウンロードできませんでした。</string>
+    <string name="update_install_failed">インストールできませんでした：%s</string>
 </resources>
