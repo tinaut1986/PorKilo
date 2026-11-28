@@ -146,4 +146,31 @@
     <string name="tutorial_step_toggle_desc">Toque aqui para ver opções de oferta como descontos, 3x2 e mais.</string>
     <string name="tutorial_step_templates_title">Modelos guardados</string>
     <string name="tutorial_step_templates_desc">Marque esta caixa para guardar a configuração deste produto como modelo reutilizável. Da próxima vez, selecione o modelo e os campos serão preenchidos automaticamente.</string>
+
+    <!-- Updates -->
+    <string name="settings_updates">Atualizações</string>
+    <string name="settings_update_channel">Canal de atualizações</string>
+    <string name="settings_update_channel_desc">A beta recebe as novidades antes, mas pode ter erros</string>
+    <string name="settings_update_channel_stable">Estável</string>
+    <string name="settings_update_channel_beta">Beta</string>
+    <string name="settings_update_auto">Procurar ao abrir a app</string>
+    <string name="settings_update_auto_desc">Verifica no GitHub se há uma versão nova</string>
+    <string name="settings_update_check_now">Procurar atualizações</string>
+    <string name="settings_update_checking">A verificar…</string>
+    <string name="settings_update_up_to_date">Tem a versão mais recente</string>
+    <string name="settings_update_available">Versão %s disponível. Toque para instalar</string>
+    <string name="settings_update_error">Não foi possível verificar. Verifique a ligação</string>
+    <string name="settings_update_dev_build">As versões de desenvolvimento não se atualizam sozinhas</string>
+    <string name="update_dialog_title">Nova versão disponível</string>
+    <string name="update_dialog_message">PorKilo %1$s está disponível (tem a %2$s).</string>
+    <string name="update_dialog_beta_note">É uma versão beta: pode ter erros.</string>
+    <string name="update_dialog_changes">Novidades</string>
+    <string name="update_dialog_install">Atualizar</string>
+    <string name="update_dialog_later">Mais tarde</string>
+    <string name="update_dialog_skip">Ignorar</string>
+    <string name="update_downloading">A transferir… %d%%</string>
+    <string name="update_permission_needed">Permita que o PorKilo instale apps desconhecidas e toque novamente em Atualizar.</string>
+    <string name="update_open_settings">Abrir definições</string>
+    <string name="update_download_failed">Não foi possível transferir a atualização.</string>
+    <string name="update_install_failed">Não foi possível instalar: %s</string>
 </resources>

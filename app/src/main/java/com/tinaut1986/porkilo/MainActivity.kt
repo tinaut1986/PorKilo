@@ -26,6 +26,8 @@ import com.tinaut1986.porkilo.ui.screens.CompareScreen
 import com.tinaut1986.porkilo.ui.screens.SettingsScreen
 import com.tinaut1986.porkilo.ui.screens.TemplatesScreen
 import com.tinaut1986.porkilo.vms.TemplateViewModel
+import com.tinaut1986.porkilo.update.UpdateViewModel
+import com.tinaut1986.porkilo.ui.components.UpdateDialog
 import com.tinaut1986.porkilo.util.ScannerUtils
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.compose.material.icons.filled.QrCodeScanner
@@ -61,6 +63,9 @@ fun PriceComparatorApp() {
     val scope = rememberCoroutineScope()
     val context = androidx.compose.ui.platform.LocalContext.current
     val templateViewModel: TemplateViewModel = viewModel()
+    val updateViewModel: UpdateViewModel = viewModel()
+    val updateState by updateViewModel.state.collectAsState()
+    LaunchedEffect(Unit) { updateViewModel.checkOnStartup() }
     val products = rememberSaveable(
         saver = listSaver(
             save = { it.toList() },
@@ -109,6 +114,15 @@ fun PriceComparatorApp() {
         val currentRoute = navBackStackEntry?.destination?.route
         val configuration = LocalConfiguration.current
         val isLandscape = configuration.orientation == Configuration.ORIENTATION_LANDSCAPE
+
+        if (updateState.showDialog) {
+            UpdateDialog(
+                state = updateState,
+                onInstall = updateViewModel::downloadAndInstall,
+                onLater = updateViewModel::dismissDialog,
+                onSkip = updateViewModel::skipVersion
+            )
+        }
 
         // Root Row handles safe areas for the side navigation
         Row(modifier = Modifier
@@ -397,7 +411,12 @@ fun PriceComparatorApp() {
                                             inclusive = true
                                         }
                                     }
-                                }
+                                },
+                                updateState = updateState,
+                                onUpdateChannelChange = updateViewModel::setChannel,
+                                onUpdateAutoCheckChange = updateViewModel::setAutoCheck,
+                                onCheckForUpdates = updateViewModel::checkNow,
+                                onShowUpdate = updateViewModel::showDialog
                             )
                         }
                         composable(ProductScreen.Edit.route) { backStackEntry ->

@@ -146,4 +146,31 @@
     <string name="tutorial_step_toggle_desc">Sakatu hemen deskontuak, 3x2 eta gehiagoko eskaintza aukerak ikusteko.</string>
     <string name="tutorial_step_templates_title">Gordetako txantiloiak</string>
     <string name="tutorial_step_templates_desc">Markatu laukitxo hau produktu honen konfigurazioa txantiloi berrerabilgarri gisa gordetzeko. Hurrengo aldian, txantiloia hautatu eta eremuak automatikoki beteko dira.</string>
+
+    <!-- Updates -->
+    <string name="settings_updates">Eguneraketak</string>
+    <string name="settings_update_channel">Eguneraketa-kanala</string>
+    <string name="settings_update_channel_desc">Betak berritasunak lehenago jasotzen ditu, baina akatsak izan ditzake</string>
+    <string name="settings_update_channel_stable">Egonkorra</string>
+    <string name="settings_update_channel_beta">Beta</string>
+    <string name="settings_update_auto">Bilatu aplikazioa irekitzean</string>
+    <string name="settings_update_auto_desc">GitHub-en bertsio berririk dagoen egiaztatzen du</string>
+    <string name="settings_update_check_now">Bilatu eguneraketak</string>
+    <string name="settings_update_checking">Egiaztatzen…</string>
+    <string name="settings_update_up_to_date">Azken bertsioa duzu</string>
+    <string name="settings_update_available">%s bertsioa eskuragarri. Sakatu instalatzeko</string>
+    <string name="settings_update_error">Ezin izan da egiaztatu. Begiratu konexioa</string>
+    <string name="settings_update_dev_build">Garapen-bertsioak ez dira beren kabuz eguneratzen</string>
+    <string name="update_dialog_title">Bertsio berria eskuragarri</string>
+    <string name="update_dialog_message">PorKilo %1$s eskuragarri dago (%2$s duzu).</string>
+    <string name="update_dialog_beta_note">Beta bertsioa da: akatsak izan ditzake.</string>
+    <string name="update_dialog_changes">Berritasunak</string>
+    <string name="update_dialog_install">Eguneratu</string>
+    <string name="update_dialog_later">Geroago</string>
+    <string name="update_dialog_skip">Saltatu</string>
+    <string name="update_downloading">Deskargatzen… %d%%</string>
+    <string name="update_permission_needed">Baimendu PorKilo-ri aplikazio ezezagunak instalatzea eta sakatu berriro Eguneratu.</string>
+    <string name="update_open_settings">Ireki ezarpenak</string>
+    <string name="update_download_failed">Ezin izan da eguneraketa deskargatu.</string>
+    <string name="update_install_failed">Ezin izan da instalatu: %s</string>
 </resources>

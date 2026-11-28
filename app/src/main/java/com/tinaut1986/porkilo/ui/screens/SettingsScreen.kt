@@ -17,6 +17,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import com.tinaut1986.porkilo.R
 import com.tinaut1986.porkilo.ThemeMode
+import com.tinaut1986.porkilo.update.CheckStatus
+import com.tinaut1986.porkilo.update.UpdateChannel
+import com.tinaut1986.porkilo.update.UpdateUiState
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
@@ -29,7 +32,12 @@ fun SettingsScreen(
     isDarkMode: Boolean,
     currentLanguage: String,
     onLanguageChange: (String) -> Unit,
-    onNavigateToAdd: () -> Unit
+    onNavigateToAdd: () -> Unit,
+    updateState: UpdateUiState,
+    onUpdateChannelChange: (UpdateChannel) -> Unit,
+    onUpdateAutoCheckChange: (Boolean) -> Unit,
+    onCheckForUpdates: () -> Unit,
+    onShowUpdate: () -> Unit
 ) {
     val configuration = androidx.compose.ui.platform.LocalConfiguration.current
     val isLandscape = configuration.orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE
@@ -109,7 +117,17 @@ fun SettingsScreen(
                 Icon(Icons.Filled.RestartAlt, contentDescription = null, tint = Color(0xFF2E7D32))
             }
         }
-        
+
+        SettingsSection(title = stringResource(R.string.settings_updates)) {
+            SettingsUpdatesItem(
+                state = updateState,
+                onChannelChange = onUpdateChannelChange,
+                onAutoCheckChange = onUpdateAutoCheckChange,
+                onCheckNow = onCheckForUpdates,
+                onShowUpdate = onShowUpdate
+            )
+        }
+
         if (!isLandscape) Spacer(modifier = Modifier.weight(1f))
         
         val versionName = try {
@@ -269,6 +287,117 @@ fun SettingsLanguageItem(
                     )
                 }
             }
+        }
+    }
+}
+
+@Composable
+fun SettingsUpdatesItem(
+    state: UpdateUiState,
+    onChannelChange: (UpdateChannel) -> Unit,
+    onAutoCheckChange: (Boolean) -> Unit,
+    onCheckNow: () -> Unit,
+    onShowUpdate: () -> Unit
+) {
+    val green = Color(0xFF2E7D32)
+
+    if (state.isDevBuild) {
+        Row(modifier = Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+            Icon(Icons.Filled.SystemUpdate, contentDescription = null, tint = Color.Gray)
+            Spacer(modifier = Modifier.width(16.dp))
+            Text(stringResource(R.string.settings_update_dev_build), style = MaterialTheme.typography.bodySmall, color = Color.Gray)
+        }
+        return
+    }
+
+    Column(modifier = Modifier.padding(12.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Icon(Icons.Filled.SystemUpdate, contentDescription = null, tint = green)
+            Spacer(modifier = Modifier.width(16.dp))
+            Column {
+                Text(stringResource(R.string.settings_update_channel), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold)
+                Text(stringResource(R.string.settings_update_channel_desc), style = MaterialTheme.typography.bodySmall, color = Color.Gray)
+            }
+        }
+
+        Spacer(modifier = Modifier.height(16.dp))
+
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            listOf(
+                Triple(UpdateChannel.STABLE, R.string.settings_update_channel_stable, Icons.Filled.Verified),
+                Triple(UpdateChannel.BETA, R.string.settings_update_channel_beta, Icons.Filled.Science)
+            ).forEach { (channel, resId, icon) ->
+                ThemeCard(
+                    title = stringResource(resId),
+                    icon = icon,
+                    selected = state.channel == channel,
+                    onClick = { onChannelChange(channel) },
+                    modifier = Modifier.weight(1f)
+                )
+            }
+        }
+    }
+
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable { onAutoCheckChange(!state.autoCheck) }
+            .padding(12.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Icon(Icons.Filled.Autorenew, contentDescription = null, tint = green)
+        Spacer(modifier = Modifier.width(16.dp))
+        Column(modifier = Modifier.weight(1f)) {
+            Text(stringResource(R.string.settings_update_auto), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold)
+            Text(stringResource(R.string.settings_update_auto_desc), style = MaterialTheme.typography.bodySmall, color = Color.Gray)
+        }
+        Switch(
+            checked = state.autoCheck,
+            onCheckedChange = onAutoCheckChange,
+            colors = SwitchDefaults.colors(checkedTrackColor = green)
+        )
+    }
+
+    val available = state.available
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(enabled = state.status != CheckStatus.CHECKING) {
+                if (state.status == CheckStatus.AVAILABLE && available != null) onShowUpdate() else onCheckNow()
+            }
+            .padding(12.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Icon(Icons.Filled.CloudDownload, contentDescription = null, tint = green)
+        Spacer(modifier = Modifier.width(16.dp))
+        Column(modifier = Modifier.weight(1f)) {
+            Text(stringResource(R.string.settings_update_check_now), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold)
+            val statusText = when (state.status) {
+                CheckStatus.IDLE -> null
+                CheckStatus.CHECKING -> stringResource(R.string.settings_update_checking)
+                CheckStatus.UP_TO_DATE -> stringResource(R.string.settings_update_up_to_date)
+                CheckStatus.AVAILABLE -> available?.let { stringResource(R.string.settings_update_available, it.version) }
+                CheckStatus.ERROR -> stringResource(R.string.settings_update_error)
+            }
+            if (statusText != null) {
+                Text(
+                    statusText,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = when (state.status) {
+                        CheckStatus.AVAILABLE -> green
+                        CheckStatus.ERROR -> MaterialTheme.colorScheme.error
+                        else -> Color.Gray
+                    }
+                )
+            }
+        }
+        if (state.status == CheckStatus.CHECKING) {
+            CircularProgressIndicator(modifier = Modifier.size(24.dp), strokeWidth = 2.dp, color = green)
+        } else {
+            Icon(Icons.Filled.Refresh, contentDescription = null, tint = green)
         }
     }
 }

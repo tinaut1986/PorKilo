@@ -146,4 +146,31 @@
     <string name="tutorial_step_toggle_desc">Appuyez ici pour voir les options d\'offres comme les remises, 3x2 et plus.</string>
     <string name="tutorial_step_templates_title">Modèles enregistrés</string>
     <string name="tutorial_step_templates_desc">Cochez cette case pour enregistrer la configuration de ce produit comme modèle réutilisable. La prochaine fois, sélectionnez le modèle et les champs se rempliront automatiquement.</string>
+
+    <!-- Updates -->
+    <string name="settings_updates">Mises à jour</string>
+    <string name="settings_update_channel">Canal de mise à jour</string>
+    <string name="settings_update_channel_desc">La bêta reçoit les nouveautés plus tôt, mais peut contenir des bugs</string>
+    <string name="settings_update_channel_stable">Stable</string>
+    <string name="settings_update_channel_beta">Bêta</string>
+    <string name="settings_update_auto">Vérifier à l’ouverture</string>
+    <string name="settings_update_auto_desc">Cherche une nouvelle version sur GitHub</string>
+    <string name="settings_update_check_now">Rechercher des mises à jour</string>
+    <string name="settings_update_checking">Vérification…</string>
+    <string name="settings_update_up_to_date">Vous avez la dernière version</string>
+    <string name="settings_update_available">Version %s disponible. Touchez pour l’installer</string>
+    <string name="settings_update_error">Vérification impossible. Vérifiez la connexion</string>
+    <string name="settings_update_dev_build">Les versions de développement ne se mettent pas à jour seules</string>
+    <string name="update_dialog_title">Nouvelle version disponible</string>
+    <string name="update_dialog_message">PorKilo %1$s est disponible (vous avez la %2$s).</string>
+    <string name="update_dialog_beta_note">C’est une version bêta : elle peut contenir des bugs.</string>
+    <string name="update_dialog_changes">Nouveautés</string>
+    <string name="update_dialog_install">Mettre à jour</string>
+    <string name="update_dialog_later">Plus tard</string>
+    <string name="update_dialog_skip">Ignorer</string>
+    <string name="update_downloading">Téléchargement… %d%%</string>
+    <string name="update_permission_needed">Autorisez PorKilo à installer des applis inconnues, puis touchez à nouveau Mettre à jour.</string>
+    <string name="update_open_settings">Ouvrir les paramètres</string>
+    <string name="update_download_failed">Impossible de télécharger la mise à jour.</string>
+    <string name="update_install_failed">Installation impossible : %s</string>
 </resources>
