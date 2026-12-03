@@ -47,6 +47,7 @@
     <string name="product_price_per_unit_for_qty">Avg. price/item</string>
     <string name="product_save_changes">SAVE CHANGES</string>
     <string name="product_add_button">ADD PRODUCT</string>
+    <string name="template_save_button">SAVE TEMPLATE</string>
     <string name="product_placeholder_name">Product</string>
     
     <string name="unit_kg">kg</string>
@@ -145,4 +146,31 @@
     <string name="tutorial_step_toggle_desc">Tap here to see offer options like discounts, 3-for-2 and more.</string>
     <string name="tutorial_step_templates_title">Saved templates</string>
     <string name="tutorial_step_templates_desc">Check this box to save this product\'s setup (name, quantity, unit) as a reusable template. Next time, select the template and the fields will fill in automatically.</string>
+
+    <!-- Updates -->
+    <string name="settings_updates">Updates</string>
+    <string name="settings_update_channel">Update channel</string>
+    <string name="settings_update_channel_desc">Beta gets new features sooner, but may have bugs</string>
+    <string name="settings_update_channel_stable">Stable</string>
+    <string name="settings_update_channel_beta">Beta</string>
+    <string name="settings_update_auto">Check when the app opens</string>
+    <string name="settings_update_auto_desc">Looks for a new version on GitHub</string>
+    <string name="settings_update_check_now">Check for updates</string>
+    <string name="settings_update_checking">Checking…</string>
+    <string name="settings_update_up_to_date">You have the latest version</string>
+    <string name="settings_update_available">Version %s available. Tap to install it</string>
+    <string name="settings_update_error">Could not check. Check your connection</string>
+    <string name="settings_update_dev_build">Development builds do not update themselves</string>
+    <string name="update_dialog_title">New version available</string>
+    <string name="update_dialog_message">PorKilo %1$s is available (you have %2$s).</string>
+    <string name="update_dialog_beta_note">This is a beta version: it may have bugs.</string>
+    <string name="update_dialog_changes">What’s new</string>
+    <string name="update_dialog_install">Update</string>
+    <string name="update_dialog_later">Later</string>
+    <string name="update_dialog_skip">Skip</string>
+    <string name="update_downloading">Downloading… %d%%</string>
+    <string name="update_permission_needed">Allow PorKilo to install unknown apps, then tap Update again.</string>
+    <string name="update_open_settings">Open settings</string>
+    <string name="update_download_failed">The update could not be downloaded.</string>
+    <string name="update_install_failed">Could not install: %s</string>
 </resources>

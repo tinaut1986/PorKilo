@@ -47,6 +47,7 @@
     <string name="product_price_per_unit_for_qty">Prezo medio/artigo</string>
     <string name="product_save_changes">GARDAR CAMBIOS</string>
     <string name="product_add_button">ENGADIR PRODUTO</string>
+    <string name="template_save_button">GARDAR FORMATO</string>
     <string name="product_placeholder_name">Produto</string>
     
     <string name="unit_kg">kg</string>
@@ -145,4 +146,31 @@
     <string name="tutorial_step_toggle_desc">Preme aquí para ver opcións de oferta como descontos, 3x2 e máis.</string>
     <string name="tutorial_step_templates_title">Formatos gardados</string>
     <string name="tutorial_step_templates_desc">Marca esta caixa para gardar a configuración deste produto como formato reutilizable. A próxima vez, selecciona o formato e os campos encherase automaticamente.</string>
+
+    <!-- Updates -->
+    <string name="settings_updates">Actualizacións</string>
+    <string name="settings_update_channel">Canle de actualizacións</string>
+    <string name="settings_update_channel_desc">A beta recibe as novidades antes, pero pode ter fallos</string>
+    <string name="settings_update_channel_stable">Estable</string>
+    <string name="settings_update_channel_beta">Beta</string>
+    <string name="settings_update_auto">Buscar ao abrir a app</string>
+    <string name="settings_update_auto_desc">Comproba en GitHub se hai unha versión nova</string>
+    <string name="settings_update_check_now">Buscar actualizacións</string>
+    <string name="settings_update_checking">Comprobando…</string>
+    <string name="settings_update_up_to_date">Tes a última versión</string>
+    <string name="settings_update_available">Versión %s dispoñible. Preme para instalala</string>
+    <string name="settings_update_error">Non se puido comprobar. Revisa a conexión</string>
+    <string name="settings_update_dev_build">As versións de desenvolvemento non se actualizan soas</string>
+    <string name="update_dialog_title">Nova versión dispoñible</string>
+    <string name="update_dialog_message">PorKilo %1$s está dispoñible (tes a %2$s).</string>
+    <string name="update_dialog_beta_note">É unha versión beta: pode ter fallos.</string>
+    <string name="update_dialog_changes">Novidades</string>
+    <string name="update_dialog_install">Actualizar</string>
+    <string name="update_dialog_later">Máis tarde</string>
+    <string name="update_dialog_skip">Omitir</string>
+    <string name="update_downloading">Descargando… %d%%</string>
+    <string name="update_permission_needed">Permite a PorKilo instalar apps descoñecidas e volve premer Actualizar.</string>
+    <string name="update_open_settings">Abrir axustes</string>
+    <string name="update_download_failed">Non se puido descargar a actualización.</string>
+    <string name="update_install_failed">Non se puido instalar: %s</string>
 </resources>
